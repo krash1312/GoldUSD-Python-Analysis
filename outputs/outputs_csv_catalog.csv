@@ -1,0 +1,14 @@
+﻿file,rows,columns,column_names
+cleaned_goldusd.csv,6399,12,"Date, Open, High, Low, Close, Volume, flag_high_lt_low, flag_open_outside_hl, flag_close_outside_hl, flag_zero_volume, flag_negative_price, flag_negative_volume"
+cleaned_goldusd_with_flags.csv,6399,20,"Date, Open, High, Low, Close, Volume, flag_high_lt_low, flag_open_outside_hl, flag_close_outside_hl, flag_zero_volume, flag_negative_price, flag_negative_volume ..."
+data_quality_summary.csv,21,2,"Проверка, Значение"
+engineered_goldusd_before_dropna.csv,6399,132,"Date, Open, High, Low, Close, Volume, flag_high_lt_low, flag_open_outside_hl, flag_close_outside_hl, flag_zero_volume, flag_negative_price, flag_negative_volume ..."
+feature_importance_random_forest_all_features.csv,128,2,"feature, importance"
+missing_values_summary.csv,6,3,"column, missing_count, missing_percent"
+model_based_importance_or_coefficients.csv,25,2,"feature, importance"
+model_dataset.csv,6198,132,"Date, Open, High, Low, Close, Volume, flag_high_lt_low, flag_open_outside_hl, flag_close_outside_hl, flag_zero_volume, flag_negative_price, flag_negative_volume ..."
+model_metrics.csv,7,7,"model, MAE, RMSE, R2, MAPE_percent, Directional_Accuracy, best_params"
+outlier_summary.csv,6,8,"column, q1, q3, iqr, lower_bound, upper_bound, outlier_count, outlier_percent"
+permutation_importance_best_model.csv,25,3,"feature, importance_mean, importance_std"
+selected_features.csv,25,1,selected_feature
+test_predictions.csv,1240,19,"Date, Close, target_next_close, target_next_return, target_direction_up, pred_Baseline_Naive_Close_t_plus_1_equals_Close_t, error_Baseline_Naive_Close_t_plus_1_equals_Close_t, pred_LinearRegression, error_LinearRegression, pred_Ridge_tuned, error_Ridge_tuned, pred_Lasso_tuned ..."
